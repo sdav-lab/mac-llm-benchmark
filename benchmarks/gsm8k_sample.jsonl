@@ -1,0 +1,1 @@
+{"benchmark": "gsm8k", "dataset": "gsm8k", "expected": "12", "id": "gsm8k_test_00001", "prompt": "Noah has 5 marbles and finds 7 more. How many marbles does he have now?\n\nReply with digits only.", "scoring": {"tolerance": 0.0, "type": "numeric"}, "source": "gsm8k/test", "split": "test"}

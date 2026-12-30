@@ -1,0 +1,2 @@
+{"id":"mmlu_style_example","benchmark":"mmlu_style","source":"format_example","system_prompt":"Answer with the single best option letter only.","prompt":"Which planet is known as the Red Planet?\nA. Venus\nB. Mars\nC. Jupiter\nD. Mercury","expected":"b","scoring":{"type":"contains"}}
+{"id":"gsm8k_style_example","benchmark":"gsm8k_style","source":"format_example","prompt":"Mia has 12 apples. She gives away 5 and then buys 9 more. How many apples does she have now? Reply with digits only.","expected":"16","scoring":{"type":"exact"}}

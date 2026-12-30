@@ -1,0 +1,4 @@
+{"id":"math_digits_only","benchmark":"smoke","source":"custom","prompt":"What is 17 multiplied by 24? Reply with digits only.","expected":"408","scoring":{"type":"exact"}}
+{"id":"syllogism_yes_no","benchmark":"smoke","source":"custom","prompt":"If all bloops are razzies and all razzies are lazzies, are all bloops definitely lazzies? Reply with yes or no only.","expected":"yes","scoring":{"type":"contains"}}
+{"id":"sorting_csv","benchmark":"smoke","source":"custom","prompt":"Sort these numbers from smallest to largest and return them as comma-separated values only: 9, 2, 14, 2, 7","expected":"2, 2, 7, 9, 14","scoring":{"type":"exact"}}
+{"id":"short_reasoning","benchmark":"smoke","source":"custom","prompt":"A train travels 60 miles in 1.5 hours. What is its average speed in miles per hour? Reply with digits only.","expected":"40","scoring":{"type":"exact"}}
