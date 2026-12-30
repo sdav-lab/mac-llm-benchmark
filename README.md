@@ -33,6 +33,8 @@ The [full report](results/2026-04/REPORT.md) has the method, the limits and the 
 
 You need macOS, Python 3.9 or later and [Ollama](https://ollama.com). The script uses only the Python standard library.
 
+The April 2026 runs used Ollama 0.20.7. A current Ollama is needed now to pull gemma4:e2b. A test on 30 December 2026 found Ollama 0.20.6 could not pull that model.
+
 ```bash
 ollama pull gemma4:e2b
 ./scripts/run_gemma4_e2b_loop.sh --max-loops 1
@@ -45,6 +47,8 @@ git clone https://github.com/arcprize/ARC-AGI-2 TESTS/ARC-AGI-2-main
 ./scripts/prepare_repo_benchmarks.py
 ./scripts/run_gemma4_e2b_loop.sh --max-loops 1
 ```
+
+The smoke suite case sorting_csv expects spaces after the commas. A correct sorted list written as 2,2,7,9,14 is graded wrong.
 
 To run any other model, or every model in the batch script:
 
